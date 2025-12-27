@@ -1,0 +1,7 @@
+{
+  "name": "Magical Birthday Wish",
+  "description": "A beautiful, animated, and responsive single-page birthday surprise with a photo gallery, heartfelt messages, and interactive confetti.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
